@@ -18,7 +18,7 @@ public class ElementAction {
 
     public void clickElement(By locator) {
         WebElement element = wait.until(ExpectedConditions
-                .elementToBeClickable(locator));
+                .visibilityOfElementLocated(locator));
         JavascriptExecutor js = (JavascriptExecutor) driver;
 
         js.executeScript("arguments[0].scrollIntoView(true);", element);
